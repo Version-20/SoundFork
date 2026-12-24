@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">SoundFork</string>
+    <string name="channel_routing_name">Active Audio Routing</string>
+    <string name="channel_routing_desc">Persistent controls while SoundFork dual audio routing is active</string>
+    <string name="channel_alerts_name">Routing Status Alerts</string>
+    <string name="channel_alerts_desc">Alerts for device disconnections and Shizuku status</string>
+    <string name="qs_tile_label">SoundFork</string>
+    <string name="action_pause_routing">Pause</string>
+    <string name="action_resume_routing">Resume</string>
+    <string name="action_stop_routing">Stop</string>
+    <string name="action_mode_toggle">Switch Mode</string>
+    <string name="action_open_switcher">Controls</string>
+    <string name="action_vol_down">-10%</string>
+    <string name="action_vol_up">+10%</string>
+</resources>

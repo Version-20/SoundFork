@@ -1,0 +1,6 @@
+{
+  "name": "SoundFork",
+  "description": "Dual audio router that sends selected apps to Bluetooth, AUX, or USB audio while keeping other media, calls, and notifications on the phone speaker via Shizuku.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
