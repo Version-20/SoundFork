@@ -25,7 +25,7 @@ For example, your music can keep playing on a Bluetooth speaker while a video pl
 4. Open a video or another app you did not select. Its sound plays from the phone speaker.
 
 > **Note:** Audio from the phone speaker can be heard by people nearby. Behavior may vary by app and device.
-
+ ![SoundFork app preview](SoundForkAppPreview.jpg)
 ## Features
 
 - **Simultaneous playback:** hear different audio on Bluetooth and the phone speaker at once.
